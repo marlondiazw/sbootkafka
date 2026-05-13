@@ -10,7 +10,7 @@ public class KafkaConsumerListener {
 
     private Logger LOGGER = LoggerFactory.getLogger(KafkaConsumerListener.class);
 
-    @KafkaListener(topics = {"viajes"}, groupId = "my-group-id")
+    @KafkaListener(topics = {"viajes"}, groupId = "my-group-id1")
     public void listener (String message) {
         LOGGER.info("Message received: "+ message);
     }
